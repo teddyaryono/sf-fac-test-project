@@ -9,3 +9,8 @@ def add(a: int, b: int) -> int:
 def subtract(a: int, b: int) -> int:
     """Return a minus b."""
     return a - b
+
+
+def negate(a: int) -> int:
+    """Return a negated."""
+    return -a
