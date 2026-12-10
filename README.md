@@ -1,2 +1,6 @@
 # sf-fac-test-project
-Tiny Python project for Software Factory staging runs
+
+A tiny Python project that Software Factory staging runs change.
+
+- Code: `calc.py`
+- Tests: `python -m unittest -v` (standard library only, no dependencies)
