@@ -9,3 +9,8 @@ def add(a: int, b: int) -> int:
 def subtract(a: int, b: int) -> int:
     """Return a minus b."""
     return a - b
+
+
+def maximum(a: int, b: int) -> int:
+    """Return the larger of a and b."""
+    return a if a >= b else b
