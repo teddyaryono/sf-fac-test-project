@@ -1,6 +1,6 @@
 import unittest
 
-from calc import add, square, subtract, triple
+from calc import add, quadruple, square, subtract, triple
 
 
 class CalcTest(unittest.TestCase):
@@ -19,6 +19,11 @@ class CalcTest(unittest.TestCase):
         self.assertEqual(triple(4), 12)
         self.assertEqual(triple(-3), -9)
         self.assertEqual(triple(0), 0)
+
+    def test_quadruple(self) -> None:
+        self.assertEqual(quadruple(4), 16)
+        self.assertEqual(quadruple(-3), -12)
+        self.assertEqual(quadruple(0), 0)
 
 
 if __name__ == "__main__":
