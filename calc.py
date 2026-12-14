@@ -19,3 +19,8 @@ def square(a: int) -> int:
 def triple(a: int) -> int:
     """Return a tripled."""
     return 3 * a
+
+
+def quadruple(a: int) -> int:
+    """Return a quadrupled."""
+    return 4 * a
