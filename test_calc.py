@@ -10,6 +10,7 @@ class CalcTest(unittest.TestCase):
     def test_subtract(self) -> None:
         self.assertEqual(subtract(5, 3), 2)
 
+    # Checks negate flips the sign of positive, negative and zero values.
     def test_negate(self) -> None:
         self.assertEqual(negate(5), -5)
         self.assertEqual(negate(-3), 3)
