@@ -9,3 +9,8 @@ def add(a: int, b: int) -> int:
 def subtract(a: int, b: int) -> int:
     """Return a minus b."""
     return a - b
+
+
+def is_even(a: int) -> bool:
+    """Return True if a is even."""
+    return a % 2 == 0
