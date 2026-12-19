@@ -11,6 +11,11 @@ def subtract(a: int, b: int) -> int:
     return a - b
 
 
+def double(a: int) -> int:
+    """Return a doubled."""
+    return 2 * a
+
+
 def square(a: int) -> int:
     """Return a squared."""
     return a * a
