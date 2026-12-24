@@ -1,0 +1,7 @@
+ft-r2 R2-14 (full staging test): a file left with git conflict markers on purpose.
+<<<<<<< ours
+ours: keep this line
+=======
+theirs: keep this line too
+>>>>>>> theirs
+last line
